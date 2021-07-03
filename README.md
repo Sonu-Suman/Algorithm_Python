@@ -1,2 +1,2 @@
-# data_str
-Data-Structure for Python 
+# Datastructure Algorithm
+Algorithm for Python
