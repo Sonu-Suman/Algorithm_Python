@@ -2,4 +2,4 @@
 Algorithm for Python
 
 
-<h1>Algorithm in Computer Science<\h1>
+<h1>Algorithm in Computer Science.
