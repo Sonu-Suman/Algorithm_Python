@@ -9,6 +9,7 @@ class Node:
         self.next = None
         
 
+# This is Single Linked list
 class SingleLinkedList:
 
     def __init__(self):
@@ -22,7 +23,7 @@ class SingleLinkedList:
             yield node
             node = node.next
             
-
+    # This is for inserting node in single Linked List
     def insertNode(self, value, location):
         newNode = Node(value)
         if self.head is None:
@@ -48,7 +49,7 @@ class SingleLinkedList:
                 if tempNode == self.tail:
                     self.tail = newNode
 
-
+    # This is for trsversing node
     def traverseSSL(self):
         if self.head is None:
             return "The SSl does not exist."
@@ -58,7 +59,7 @@ class SingleLinkedList:
                 print(node.value)
                 node = node.next
 
-
+    # This is for searching a node and printing node value
     def SearchNode(self, value):
         if self.head is None:
             print("The SSL does not exist.")
@@ -71,7 +72,7 @@ class SingleLinkedList:
                 node = node.next
                 print("Your node does not exist in the single linked list.")
 
-
+    # This is for deleting a node in Single Liked List.
     def deleteNode(self, location):
         if self.head is None:
             print("The SSL does not exist")
@@ -103,7 +104,7 @@ class SingleLinkedList:
                 nextNode = tempNode.next
                 tempNode.next = nextNode.next
 
-
+    # This is for deleting entire Single Linked List
     def deleteSSL(self):
         if self.head is None:
             print("The SSL does not exist.")
