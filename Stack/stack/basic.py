@@ -7,6 +7,8 @@ class Stack:
         return "added successfully!"
 
     def get(self):
+        if self.isEmpty():
+            return "Nothing in stack."
         return self.stack.pop(-1)
 
     def noOfitems(self):
@@ -14,11 +16,19 @@ class Stack:
 
     
     def items(self):
+        if self.isEmpty():
+            return "Nothing in stack"
+
         l = []
         for i in reversed(self.stack):
             l.append(i)
 
         return l
+
+    def isEmpty(self):
+        if len(self.stack)==0:
+            return True
+        return False
 
 
 s = Stack()
