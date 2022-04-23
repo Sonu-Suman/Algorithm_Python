@@ -39,6 +39,13 @@ class Stack:
             return s
         return "Stack is Empty."
 
+    def Top(self):
+        if not self.isEmpty():
+            s = self.stack.pop(-1)
+            self.stack.append(s)
+            return s
+        return "Stack is empty"
+
 
 s = Stack(10)
 print(s.add(2))
